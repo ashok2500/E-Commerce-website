@@ -1,0 +1,385 @@
+{
+  "products": [
+    {
+      "name": "10 cm Electric Sparklers (Golden Spark)",
+      "price": 65,
+      "originalPrice": 95,
+      "category": "Sparklers",
+      "stock": 450,
+      "pieces": "1 Box / 10 Pcs",
+      "soundLevel": "Low",
+      "rating": 4.9,
+      "isBestSeller": true,
+      "isEcoFriendly": true,
+      "description": "10cm electric glittering golden sparkles, safe for kids, low smoke formulation with 45-second burn time.",
+      "images": [
+        "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1531259683007-016a7b628fc3?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1498931299472-f7a63a5a1cfa?auto=format&fit=crop&w=800&q=80"
+      ],
+      "_id": "prod_1",
+      "createdAt": "2026-08-26T11:13:35.652Z"
+    },
+    {
+      "name": "30 cm Color Sparklers (Red, Green, Gold)",
+      "price": 180,
+      "originalPrice": 260,
+      "category": "Sparklers",
+      "stock": 280,
+      "pieces": "1 Box / 5 Pcs (Extra Long)",
+      "soundLevel": "Low",
+      "rating": 4.95,
+      "isBestSeller": true,
+      "isEcoFriendly": true,
+      "description": "Giant 30cm multi-color sparklers offering long-lasting radiant bursts of crimson, emerald, and gold.",
+      "images": [
+        "https://images.unsplash.com/photo-1531259683007-016a7b628fc3?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80"
+      ],
+      "_id": "prod_2",
+      "createdAt": "2026-08-26T11:13:35.652Z"
+    },
+    {
+      "name": "Special Ground Chakkar Deluxe (Spinning Fire)",
+      "price": 140,
+      "originalPrice": 210,
+      "category": "Ground Chakkars",
+      "stock": 320,
+      "pieces": "1 Box / 10 Pcs",
+      "soundLevel": "Medium",
+      "rating": 4.8,
+      "isBestSeller": true,
+      "isEcoFriendly": true,
+      "description": "High-speed spinning ground chakkars creating a vivid ring of dazzling golden and silver fire whirlpools.",
+      "images": [
+        "https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80"
+      ],
+      "_id": "prod_3",
+      "createdAt": "2026-08-26T11:13:35.652Z"
+    },
+    {
+      "name": "Flower Pots Special (Giant Gold Fountain)",
+      "price": 195,
+      "originalPrice": 280,
+      "category": "Flower Pots",
+      "stock": 250,
+      "pieces": "1 Box / 10 Pcs",
+      "soundLevel": "Low",
+      "rating": 4.9,
+      "isBestSeller": true,
+      "isEcoFriendly": true,
+      "description": "Majestic upright flower pot fountains ascending up to 15 feet with thick showers of golden and silver stars.",
+      "images": [
+        "https://images.unsplash.com/photo-1498931299472-f7a63a5a1cfa?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=800&q=80"
+      ],
+      "_id": "prod_4",
+      "createdAt": "2026-08-26T11:13:35.652Z"
+    },
+    {
+      "name": "Color Koti Flower Pots (Tri-Color Fountain)",
+      "price": 260,
+      "originalPrice": 380,
+      "category": "Flower Pots",
+      "stock": 180,
+      "pieces": "1 Box / 10 Pcs",
+      "soundLevel": "Low",
+      "rating": 5,
+      "isBestSeller": true,
+      "isEcoFriendly": true,
+      "description": "Tri-color changing fountains shifting from royal violet to fiery amber and sparkling neon green.",
+      "images": [
+        "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1498931299472-f7a63a5a1cfa?auto=format&fit=crop&w=800&q=80"
+      ],
+      "_id": "prod_5",
+      "createdAt": "2026-08-26T11:13:35.652Z"
+    },
+    {
+      "name": "Whistling Sky Rocket Deluxe (Sound & Light)",
+      "price": 220,
+      "originalPrice": 320,
+      "category": "Rockets & Parachutes",
+      "stock": 190,
+      "pieces": "1 Box / 10 Pcs",
+      "soundLevel": "Aerial Spectacle",
+      "rating": 4.85,
+      "isBestSeller": false,
+      "isEcoFriendly": true,
+      "description": "Fast vertical flight rockets producing sharp whistling sound followed by a radiant multi-star burst at high altitude.",
+      "images": [
+        "https://images.unsplash.com/photo-1531259683007-016a7b628fc3?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=800&q=80"
+      ],
+      "_id": "prod_6",
+      "createdAt": "2026-08-26T11:13:35.652Z"
+    },
+    {
+      "name": "12 Shots Multi-Color Aerial Cake",
+      "price": 490,
+      "originalPrice": 750,
+      "category": "Multi-Sky Shots (12-240 Shots)",
+      "stock": 110,
+      "pieces": "1 Unit / 12 Shots",
+      "soundLevel": "Aerial Spectacle",
+      "rating": 5,
+      "isBestSeller": true,
+      "isEcoFriendly": true,
+      "description": "12 consecutive sky bursts filling the night sky with palm trees, brocade crowns, and crackling willow effects.",
+      "images": [
+        "https://images.unsplash.com/photo-1498931299472-f7a63a5a1cfa?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80"
+      ],
+      "_id": "prod_7",
+      "createdAt": "2026-08-26T11:13:35.652Z"
+    },
+    {
+      "name": "30 Shots Hollywood Sky Spectacular",
+      "price": 1150,
+      "originalPrice": 1650,
+      "category": "Multi-Sky Shots (12-240 Shots)",
+      "stock": 85,
+      "pieces": "1 Unit / 30 Sky Shots",
+      "soundLevel": "Aerial Spectacle",
+      "rating": 5,
+      "isBestSeller": true,
+      "isEcoFriendly": true,
+      "description": "Grand festive night show with 30 rapid-fire aerial bursts of strobes, chrysanthemums, and thunderous finale.",
+      "images": [
+        "https://images.unsplash.com/photo-1531259683007-016a7b628fc3?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1498931299472-f7a63a5a1cfa?auto=format&fit=crop&w=800&q=80"
+      ],
+      "_id": "prod_8",
+      "createdAt": "2026-08-26T11:13:35.652Z"
+    },
+    {
+      "name": "120 Shots Royal Sivakasi Galaxy Wonder",
+      "price": 3400,
+      "originalPrice": 4800,
+      "category": "Multi-Sky Shots (12-240 Shots)",
+      "stock": 45,
+      "pieces": "1 Mega Box / 120 Continuous Shots",
+      "soundLevel": "Aerial Spectacle",
+      "rating": 5,
+      "isBestSeller": true,
+      "isEcoFriendly": true,
+      "description": "The ultimate fireworks showpiece: 120 nonstop sky fireworks with strobe cascades, golden tails, and titanium salute.",
+      "images": [
+        "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1531259683007-016a7b628fc3?auto=format&fit=crop&w=800&q=80"
+      ],
+      "_id": "prod_9",
+      "createdAt": "2026-08-26T11:13:35.652Z"
+    },
+    {
+      "name": "Classic 5star Atom Bomb (Green Shell)",
+      "price": 160,
+      "originalPrice": 240,
+      "category": "Sound & Atom Bombs",
+      "stock": 300,
+      "pieces": "1 Box / 10 Pcs",
+      "soundLevel": "High",
+      "rating": 4.75,
+      "isBestSeller": false,
+      "isEcoFriendly": true,
+      "description": "Traditional loud sound cracker with high-decibel eco-friendly acoustic blast and flash.",
+      "images": [
+        "https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=800&q=80"
+      ],
+      "_id": "prod_10",
+      "createdAt": "2026-08-26T11:13:35.652Z"
+    },
+    {
+      "name": "Kids Magic Peacock & Pop Pop Snappers",
+      "price": 90,
+      "originalPrice": 140,
+      "category": "Kids Specials & Novelties",
+      "stock": 400,
+      "pieces": "1 Combo Box / 50 Snaps + 2 Peacocks",
+      "soundLevel": "Low",
+      "rating": 4.9,
+      "isBestSeller": true,
+      "isEcoFriendly": true,
+      "description": "Child-safe novelty crackers: magical peacock fountain with spreading multi-color fan tail plus throw-down snappers.",
+      "images": [
+        "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1498931299472-f7a63a5a1cfa?auto=format&fit=crop&w=800&q=80"
+      ],
+      "_id": "prod_11",
+      "createdAt": "2026-08-26T11:13:35.652Z"
+    },
+    {
+      "name": "5star Family VIP Festive Gift Box (45 Varieties)",
+      "price": 2850,
+      "originalPrice": 4200,
+      "category": "Mega Festive Gift Boxes",
+      "stock": 60,
+      "pieces": "1 Mega Luxury Box / 45 Items",
+      "soundLevel": "Medium",
+      "rating": 5,
+      "isBestSeller": true,
+      "isEcoFriendly": true,
+      "description": "Complete family celebration pack packed with sparklers, chakkars, flower pots, whistling rockets, aerial shots & novelties in a royal presentation box.",
+      "images": [
+        "https://images.unsplash.com/photo-1531259683007-016a7b628fc3?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80"
+      ],
+      "_id": "prod_12",
+      "createdAt": "2026-08-26T11:13:35.652Z"
+    }
+  ],
+  "categories": [
+    {
+      "_id": "cat_1",
+      "name": "Sparklers"
+    },
+    {
+      "_id": "cat_2",
+      "name": "Ground Chakkars"
+    },
+    {
+      "_id": "cat_3",
+      "name": "Flower Pots"
+    },
+    {
+      "_id": "cat_4",
+      "name": "Rockets & Parachutes"
+    },
+    {
+      "_id": "cat_5",
+      "name": "Multi-Sky Shots (12-240 Shots)"
+    },
+    {
+      "_id": "cat_6",
+      "name": "Sound & Atom Bombs"
+    },
+    {
+      "_id": "cat_7",
+      "name": "Kids Specials & Novelties"
+    },
+    {
+      "_id": "cat_8",
+      "name": "Mega Festive Gift Boxes"
+    }
+  ],
+  "orders": [
+    {
+      "_id": "ord_1",
+      "orderNumber": "5STAR-2025-1001",
+      "orderType": "online",
+      "customer": {
+        "name": "Ramesh Kumar",
+        "mobile": "9876543210",
+        "email": "ramesh.k@gmail.com",
+        "address": "14, Gandhi Road, T. Nagar",
+        "pincode": "600017"
+      },
+      "items": [
+        {
+          "productId": "prod_1",
+          "name": "10 cm Electric Sparklers (Golden Spark)",
+          "category": "Sparklers",
+          "price": 65,
+          "quantity": 4,
+          "total": 260
+        },
+        {
+          "productId": "prod_4",
+          "name": "Flower Pots Special (Giant Gold Fountain)",
+          "category": "Flower Pots",
+          "price": 195,
+          "quantity": 2,
+          "total": 390
+        },
+        {
+          "productId": "prod_7",
+          "name": "12 Shots Multi-Color Aerial Cake",
+          "category": "Multi-Sky Shots (12-240 Shots)",
+          "price": 490,
+          "quantity": 1,
+          "total": 490
+        }
+      ],
+      "subtotal": 1140,
+      "deliveryCharge": 50,
+      "discount": 0,
+      "grandTotal": 1190,
+      "paymentMethod": "COD",
+      "paymentStatus": "Pending",
+      "deliveryStatus": "Shipped",
+      "createdAt": "2026-08-24T11:13:35.652Z"
+    },
+    {
+      "_id": "ord_2",
+      "orderNumber": "5STAR-SPOT-1002",
+      "orderType": "offline_spot",
+      "customer": {
+        "name": "Venkatesh S",
+        "mobile": "9845012345",
+        "email": "",
+        "address": "Counter Walk-in Sale",
+        "pincode": "626123"
+      },
+      "items": [
+        {
+          "productId": "prod_12",
+          "name": "5star Family VIP Festive Gift Box (45 Varieties)",
+          "category": "Mega Festive Gift Boxes",
+          "price": 2850,
+          "quantity": 2,
+          "total": 5700
+        }
+      ],
+      "subtotal": 5700,
+      "deliveryCharge": 0,
+      "discount": 200,
+      "grandTotal": 5500,
+      "paymentMethod": "GPay",
+      "paymentStatus": "Paid",
+      "deliveryStatus": "Completed",
+      "billingStaff": "Counter POS 1",
+      "createdAt": "2026-08-26T07:13:35.652Z"
+    }
+  ],
+  "users": [
+    {
+      "_id": "usr_admin",
+      "name": "5star Admin",
+      "email": "5starcrackers.in@gmail.com",
+      "mobile": "9999999999",
+      "password": "$2a$10$bgvbhnxkguE0atukZVRl5.XZW3lm.z0fMgr1dmW7TN55jhzNPvime",
+      "role": "admin",
+      "isVerified": true
+    },
+    {
+      "_id": "usr_admin_alt",
+      "name": "5star Admin",
+      "email": "admin@5starcrackers.com",
+      "mobile": "9999999999",
+      "password": "$2a$10$k.qp0NmoUSFzzmHLxbj00OTVMI65F6NBObVmyrR4gZ11Rrz1YmO26",
+      "role": "admin",
+      "isVerified": true
+    },
+    {
+      "_id": "usr_1787742837762",
+      "name": "Test Customer",
+      "email": "testuser_1787742816352@example.com",
+      "mobile": "9876543210",
+      "password": "$2a$10$yrDqPoHYVZN6v7UytaiocOBUA/3ttVjYIVENsnA/h5jzx3UEZW2vO",
+      "role": "user",
+      "isVerified": true,
+      "createdAt": "2026-08-26T11:13:57.762Z"
+    },
+    {
+      "_id": "usr_1787743999684",
+      "name": "Ashok",
+      "email": "ashok19032006@gmail.com",
+      "mobile": "9042312500",
+      "password": "$2a$10$W3M7zbRInOD6SbsvHwA6z.Yi/YIINoDxvhH/89NpfI0EZNMJD2RKa",
+      "role": "user",
+      "isVerified": true,
+      "createdAt": "2026-08-26T11:33:19.684Z"
+    }
+  ]
+}
